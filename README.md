@@ -1,2 +1,2 @@
-# ai-Training-week1
-week 1-python and Data Engineering Training Tasks
+# AI Training Week 1
+Employee Data Visualization using Python
